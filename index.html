@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كاشخ - خياطة رجالية فاخرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <!-- Logo — RIGHT side (RTL start) -->
+      <a href="#home" class="nav__logo">
+        <img src="logo.svg" alt="كاشخ" class="logo-img" />
+      </a>
+
+      <!-- Nav links — LEFT side -->
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link active">الرئيسية</a></li>
+        <li><a href="#about" class="nav__link">من نحن</a></li>
+        <li><a href="#services" class="nav__link">خدماتنا</a></li>
+        <li><a href="#gallery" class="nav__link">أعمالنا</a></li>
+        <li><a href="#contact" class="nav__link">تواصل معنا</a></li>
+      </ul>
+
+      <button class="nav__toggle" id="navToggle" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== LOGO UPLOAD OVERLAY (hidden once logo is set) ===== -->
+  <div id="logoSetup" class="logo-setup">
+    <div class="logo-setup__box">
+      <p>ارفع صورة الشعار مرة واحدة</p>
+      <label class="btn btn--primary" for="logoFileInput">
+        اختر الصورة
+        <input type="file" id="logoFileInput" accept="image/*" />
+      </label>
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__bg"></div>
+    <!-- Logo as large masked background image -->
+    <div class="hero__logo-bg" id="heroLogoBg"></div>
+    <div class="container hero__content">
+      <div class="hero__badge">خياطة رجالية فاخرة</div>
+      <p class="hero__tagline">أناقتك هي فنّنا — نفصّل لك الأناقة بحرفية لا مثيل لها</p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">احجز موعدك</a>
+        <a href="#services" class="btn btn--outline">اكتشف خدماتنا</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <div class="scroll-indicator"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">من نحن</span>
+        <h2 class="section__title">حرفة توارثناها جيلاً بعد جيل</h2>
+        <div class="section__divider"></div>
+      </div>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>في <strong>كاشخ</strong>، نؤمن بأن الملابس ليست مجرد قماش — بل هي انعكاس لشخصيتك وتعبير عن ذوقك الرفيع. منذ أكثر من عقدين، نقدم خدمات الخياطة الرجالية الفاخرة بأيدٍ ماهرة وعيون ذوّاقة للتفاصيل.</p>
+          <p>كل قطعة نخيطها تمر بمراحل دقيقة من القياس والتصميم والحياكة لتخرج بالشكل المثالي الذي يليق بقامتك وأسلوبك.</p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__number">20+</span>
+              <span class="stat__label">سنة خبرة</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">5000+</span>
+              <span class="stat__label">عميل راضٍ</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">100%</span>
+              <span class="stat__label">أقمشة فاخرة</span>
+            </div>
+          </div>
+        </div>
+        <!-- About image slideshow — left side -->
+        <div class="about__image-wrap">
+          <div class="about__slider" id="aboutSlider">
+
+            <!-- Slide 0 -->
+            <div class="about__slide active" id="aslide0">
+              <img class="about__slide-img" id="aimg0" src="" alt="" />
+              <label class="about__upload-btn" for="ainput0">
+                <span>+ ارفع صورة</span>
+                <input type="file" id="ainput0" accept="image/*" />
+              </label>
+            </div>
+
+            <!-- Slide 1 -->
+            <div class="about__slide" id="aslide1">
+              <img class="about__slide-img" id="aimg1" src="" alt="" />
+              <label class="about__upload-btn" for="ainput1">
+                <span>+ ارفع صورة</span>
+                <input type="file" id="ainput1" accept="image/*" />
+              </label>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="about__slide" id="aslide2">
+              <img class="about__slide-img" id="aimg2" src="" alt="" />
+              <label class="about__upload-btn" for="ainput2">
+                <span>+ ارفع صورة</span>
+                <input type="file" id="ainput2" accept="image/*" />
+              </label>
+            </div>
+
+            <!-- Dot navigation -->
+            <div class="about__dots">
+              <button class="about__dot active" data-slide="0"></button>
+              <button class="about__dot" data-slide="1"></button>
+              <button class="about__dot" data-slide="2"></button>
+            </div>
+
+            <!-- Arrows -->
+            <button class="about__arrow about__arrow--prev" id="sliderPrev">&#8250;</button>
+            <button class="about__arrow about__arrow--next" id="sliderNext">&#8249;</button>
+          </div>
+          <div class="about__decoration"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">خدماتنا</span>
+        <h2 class="section__title">ما نقدمه لك</h2>
+        <div class="section__divider"></div>
+      </div>
+      <div class="services__grid">
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16,8 L48,8 L52,56 L12,56 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M22,8 L28,22 L32,16 L36,22 L42,8" fill="none" stroke="currentColor" stroke-width="2"/>
+              <line x1="32" y1="22" x2="32" y2="56" stroke="currentColor" stroke-width="2"/>
+              <rect x="26" y="30" width="12" height="8" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">البدلات الرسمية</h3>
+          <p class="service-card__text">بدلات مفصّلة حسب مقاساتك الدقيقة بأجود أقمشة الصوف والكشمير الإيطالية.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20,10 Q32,6 44,10 L50,30 L40,28 L40,54 L24,54 L24,28 L14,30 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+              <line x1="32" y1="10" x2="32" y2="54" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3,3"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">الثياب والكاندورة</h3>
+          <p class="service-card__text">ثياب ودشاديش رجالية فاخرة بتصاميم كلاسيكية وعصرية تناسب جميع المناسبات.</p>
+        </div>
+
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="20" fill="none" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M22,32 L29,39 L42,25" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">التعديلات والإصلاحات</h3>
+          <p class="service-card__text">تعديل الملابس الجاهزة لتناسب مقاساتك تماماً وإصلاح أي عيوب في الخياطة.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32,8 L38,26 L58,26 L42,37 L48,55 L32,44 L16,55 L22,37 L6,26 L26,26 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">الأقمشة الفاخرة</h3>
+          <p class="service-card__text">مجموعة واسعة من أفخر الأقمشة العالمية: إيطالية، إنجليزية، وتركية بألوان وأنماط متنوعة.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="10" width="44" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/>
+              <line x1="10" y1="28" x2="54" y2="28" stroke="currentColor" stroke-width="2"/>
+              <line x1="32" y1="10" x2="32" y2="54" stroke="currentColor" stroke-width="2"/>
+              <circle cx="21" cy="19" r="3" fill="currentColor" opacity="0.5"/>
+              <circle cx="43" cy="19" r="3" fill="currentColor" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">تصميم خاص بك</h3>
+          <p class="service-card__text">نعمل معك لتصميم قطعتك الخاصة من الصفر وفق تصورك وذوقك الشخصي.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">أعمالنا</span>
+        <h2 class="section__title">لمحة من إبداعاتنا</h2>
+        <div class="section__divider"></div>
+      </div>
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--large" style="display:flex; flex-direction:column; height:auto; gap:0;">
+          <!-- slider -->
+          <div class="tatreed__slider" id="tatreedSlider">
+            <div class="tatreed__slide active" id="tslide0">
+              <img class="tatreed__img" id="timg0" src="" alt="" />
+              <div class="tatreed__empty"><span>الصورة 1</span></div>
+            </div>
+            <div class="tatreed__slide" id="tslide1">
+              <img class="tatreed__img" id="timg1" src="" alt="" />
+              <div class="tatreed__empty"><span>الصورة 2</span></div>
+            </div>
+            <div class="tatreed__slide" id="tslide2">
+              <img class="tatreed__img" id="timg2" src="" alt="" />
+              <div class="tatreed__empty"><span>الصورة 3</span></div>
+            </div>
+            <div class="tatreed__slide" id="tslide3">
+              <img class="tatreed__img" id="timg3" src="" alt="" />
+              <div class="tatreed__empty"><span>الصورة 4</span></div>
+            </div>
+            <div class="tatreed__slide" id="tslide4">
+              <img class="tatreed__img" id="timg4" src="" alt="" />
+              <div class="tatreed__empty"><span>الصورة 5</span></div>
+            </div>
+            <div class="tatreed__label">التطريز الملكي</div>
+            <div class="tatreed__dots">
+              <button class="tatreed__dot active" data-t="0"></button>
+              <button class="tatreed__dot" data-t="1"></button>
+              <button class="tatreed__dot" data-t="2"></button>
+              <button class="tatreed__dot" data-t="3"></button>
+              <button class="tatreed__dot" data-t="4"></button>
+            </div>
+            <button class="tatreed__arrow tatreed__arrow--prev" id="tPrev">&#8250;</button>
+            <button class="tatreed__arrow tatreed__arrow--next" id="tNext">&#8249;</button>
+          </div>
+          <!-- upload buttons OUTSIDE slider — always clickable -->
+          <div class="tatreed__upload-bar">
+            <label class="t-upload-btn" for="tinput0">↑ 1<input type="file" id="tinput0" accept="image/*" style="display:none" /></label>
+            <label class="t-upload-btn" for="tinput1">↑ 2<input type="file" id="tinput1" accept="image/*" style="display:none" /></label>
+            <label class="t-upload-btn" for="tinput2">↑ 3<input type="file" id="tinput2" accept="image/*" style="display:none" /></label>
+            <label class="t-upload-btn" for="tinput3">↑ 4<input type="file" id="tinput3" accept="image/*" style="display:none" /></label>
+            <label class="t-upload-btn" for="tinput4">↑ 5<input type="file" id="tinput4" accept="image/*" style="display:none" /></label>
+          </div>
+        </div>
+        <label class="gallery__item" style="position:relative;overflow:hidden;cursor:pointer;" id="thobeSlot" for="thobeInput">
+          <img id="thobeImg" src="" alt="الثوب العربي" style="width:100%;height:100%;object-fit:cover;display:none;border-radius:var(--radius-lg);" />
+          <div id="thobePlaceholder" class="gallery__placeholder">
+            <span>الثوب العربي</span>
+          </div>
+          <input type="file" id="thobeInput" accept="image/*" style="display:none" />
+        </label>
+        <label class="gallery__item" style="position:relative; overflow:hidden; cursor:pointer;" id="badlaSlot" for="badlaInput">
+          <img id="badlaImg" src="" alt="البدلة الرسمية" style="width:100%;height:100%;object-fit:cover;display:none;border-radius:var(--radius-lg);" />
+          <div id="badlaPlaceholder" class="gallery__placeholder">
+            <span>البدلة الرسمية</span>
+          </div>
+          <input type="file" id="badlaInput" accept="image/*" style="display:none" />
+        </label>
+        <!-- مجموعة الأقمشة — 4 fabric images -->
+        <div class="gallery__item gallery__item--wide gallery__fabrics">
+          <div class="fabrics__header">
+            <span>مجموعة الأقمشة</span>
+          </div>
+          <div class="fabrics__grid">
+            <div class="fabric-slot" data-key="fabric0">
+              <img id="fabric0" src="" alt="قماش 1" class="fabric-img hidden" />
+              <label class="fabric-upload" for="fabricInput0">
+                <span>+ ارفع صورة</span>
+                <input type="file" id="fabricInput0" accept="image/*" />
+              </label>
+            </div>
+            <div class="fabric-slot" data-key="fabric1">
+              <img id="fabric1" src="" alt="قماش 2" class="fabric-img hidden" />
+              <label class="fabric-upload" for="fabricInput1">
+                <span>+ ارفع صورة</span>
+                <input type="file" id="fabricInput1" accept="image/*" />
+              </label>
+            </div>
+            <div class="fabric-slot" data-key="fabric2">
+              <img id="fabric2" src="" alt="قماش 3" class="fabric-img hidden" />
+              <label class="fabric-upload" for="fabricInput2">
+                <span>+ ارفع صورة</span>
+                <input type="file" id="fabricInput2" accept="image/*" />
+              </label>
+            </div>
+            <div class="fabric-slot" data-key="fabric3">
+              <img id="fabric3" src="" alt="قماش 4" class="fabric-img hidden" />
+              <label class="fabric-upload" for="fabricInput3">
+                <span>+ ارفع صورة</span>
+                <input type="file" id="fabricInput3" accept="image/*" />
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="process section">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">كيف نعمل</span>
+        <h2 class="section__title">خطوات بسيطة نحو أناقتك</h2>
+        <div class="section__divider"></div>
+      </div>
+      <div class="process__steps">
+        <div class="process__step">
+          <div class="process__number">01</div>
+          <h3>الاستشارة</h3>
+          <p>نلتقي بك ونستمع إلى تصورك واحتياجاتك بشكل كامل.</p>
+        </div>
+        <div class="process__arrow">&#8592;</div>
+        <div class="process__step">
+          <div class="process__number">02</div>
+          <h3>اختيار القماش</h3>
+          <p>نعرض عليك مجموعتنا من أفخر الأقمشة العالمية لتختار ما يناسبك.</p>
+        </div>
+        <div class="process__arrow">&#8592;</div>
+        <div class="process__step">
+          <div class="process__number">03</div>
+          <h3>القياس الدقيق</h3>
+          <p>نأخذ مقاساتك بدقة متناهية لضمان القصة المثالية.</p>
+        </div>
+        <div class="process__arrow">&#8592;</div>
+        <div class="process__step">
+          <div class="process__number">04</div>
+          <h3>التسليم</h3>
+          <p>نسلمك قطعتك بعد التدقيق الكامل لتخرج بأبهى صورة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">تواصل معنا</span>
+        <h2 class="section__title">نسعد بخدمتك</h2>
+        <div class="section__divider"></div>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <h4>العنوان</h4>
+              <a href="https://maps.app.goo.gl/m4f4JydMsBWbShmMA" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none; display:block;">شارع مشتان، الرفاع الشرقي، مملكة البحرين</a>
+              <a href="https://maps.app.goo.gl/BZWLNYNgvJ6su6WE9" target="_blank" rel="noopener noreferrer" style="display:block; margin-top:6px; opacity:0.8; color:inherit; text-decoration:none;">مدينة خليفة، جو، مملكة البحرين</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.03 1.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14h-1.08z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>الهاتف</h4>
+              <p>فرع الرفاع: <a href="tel:17555611" dir="ltr" style="color:inherit; text-decoration:none;">17555611</a></p>
+              <p style="margin-top:6px;">فرع مدينة خليفة: <a href="tel:17555622" dir="ltr" style="color:inherit; text-decoration:none;">17555622</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div>
+              <h4>البريد الإلكتروني</h4>
+              <a href="mailto:kashekh.bh@gmail.com" style="color:inherit; text-decoration:none;">kashekh.bh@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <path d="M8 21h8M12 17v4"/>
+              </svg>
+            </div>
+            <div>
+              <h4>ساعات العمل</h4>
+              <p>السبت — الخميس: 10 صباحاً – 1 ظهراً &nbsp;|&nbsp; 4 مساءً – 9:30 مساءً</p>
+              <p style="margin-top:6px; opacity:0.7;">الجمعة: مغلق</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact__form" id="contactForm">
+          <div class="form__row">
+            <div class="form__group">
+              <label for="name">الاسم الكريم</label>
+              <input type="text" id="name" name="name" placeholder="أدخل اسمك" required />
+            </div>
+            <div class="form__group">
+              <label for="phone">رقم الهاتف</label>
+              <input type="tel" id="phone" name="phone" placeholder="05X XXX XXXX" dir="ltr" required />
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="service">الخدمة المطلوبة</label>
+            <select id="service" name="service">
+              <option value="">اختر الخدمة</option>
+              <option value="suit">بدلة رسمية</option>
+              <option value="thobe">ثوب / كانديرة</option>
+              <option value="occasion">ملابس مناسبات</option>
+              <option value="alteration">تعديل وإصلاح</option>
+              <option value="custom">تصميم خاص</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="message">رسالتك</label>
+            <textarea id="message" name="message" rows="4" placeholder="أخبرنا عن طلبك..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">إرسال الطلب</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="logo.svg" alt="كاشخ" class="footer-logo-img" />
+          <p>خياطة رجالية فاخرة تجمع بين الأصالة والعصرية بلمسة إبداعية متميزة.</p>
+        </div>
+        <div class="footer__links">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">من نحن</a></li>
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#gallery">أعمالنا</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div class="footer__social">
+          <h4>تابعنا</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/kashekh.bh/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="انستغرام">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="تويتر/X">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="واتساب">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="سناب شات">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>جميع الحقوق محفوظة &copy; 2025 — كاشخ للخياطة الرجالية الفاخرة</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="العودة للأعلى">&#8593;</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
